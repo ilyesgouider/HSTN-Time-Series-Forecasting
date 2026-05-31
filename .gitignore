@@ -1,0 +1,17 @@
+# Environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Saved Weights (Optional: if you don't want to push massive .pth files)
+checkpoints/*.pth
